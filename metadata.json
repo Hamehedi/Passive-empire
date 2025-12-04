@@ -1,0 +1,5 @@
+{
+  "name": "SEO Blog Generator",
+  "description": "A dynamic React blog application with local persistence, automated content generation using Gemini, and dynamic SEO metadata management.",
+  "requestFramePermissions": []
+}
